@@ -129,7 +129,8 @@ So Sánh: Strategy của tôi vs Baseline
 | -------------- | ---------------- | --------------------- | --------------------------------------------------------- | --------------------------------------------------- |
 | Phạm Thanh Lam | RecursiveChunker | 8/10                  | Cân bằng giữa độ dài và ngữ cảnh, thường mạnh ở retrieval | Sinh nhiều chunk hơn, khó kiểm tra thủ công hơn     |
 | Lê Hồng Quân   | SentenceChunker  | 7.5/10                | Chunk dễ đọc, giữ ngữ nghĩa tự nhiên, hợp với FAQ/policy  | Một số chunk dài nên retrieval chưa luôn đứng top-1 |
-| Linh           | FixedSizeChunker |                       | Dễ triển khai, chunk size ổn định                         | Dễ cắt ngang ý và làm mất ngữ cảnh                  |
+| Linh           | FixedSizeChunker | 5/10                  | Dễ triển khai, chunk size ổn định                         | Dễ cắt ngang ý và làm mất ngữ cảnh                  |
+| Nguyễn Đức Hải | MarkdownChunker  | 8/10                  | Giữ trọn ngữ cảnh theo heading, phù hợp với FAQ           | Chunk size không ổn định, phụ thuộc cấu trúc doc    |
 
 **Strategy nào tốt nhất cho domain này? Tại sao?**
 
